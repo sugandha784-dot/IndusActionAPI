@@ -1,0 +1,45 @@
+@IndusActionAPI_HostAddress = https://localhost:7121
+
+//GET {{IndusActionAPI_HostAddress}}/weatherforecast/
+//Accept: application/json
+
+###
+
+POST {{IndusActionAPI_HostAddress}}/api/ordermangs
+Content-Type: application/json
+
+{
+
+  "ProductName": "Refrigerator",
+  "Category": "Electronic",
+  "Status" : "Instock"
+
+}
+
+###
+
+GET {{IndusActionAPI_HostAddress}}/api/ordermangs
+
+###
+
+
+
+
+
+
+//@id=1
+PUT {{IndusActionAPI_HostAddress}}/api/ordermangs/1
+Content-Type: application/json
+
+{
+ "Id": 1,
+   "ProductName": "Washing Machine",
+  "Category": "Electronic",
+  "Status" : "OutOfstock"
+}
+
+###
+
+DELETE {{IndusActionAPI_HostAddress}}/api/ordermangs/1
+
+###
